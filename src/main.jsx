@@ -9,6 +9,7 @@ import Services from './views/Services.jsx'
 import NotFound from './views/NotFound.jsx'
 import Header from './components/Header.jsx'; 
 import Contact from './views/Contact.jsx'
+import Wards from './views/Wards.jsx';
   
 const router = createBrowserRouter([ 
   {
@@ -25,6 +26,10 @@ const router = createBrowserRouter([
         element: <Services />
       },
       {
+        path: '/wards',
+        element: <Wards />
+      },
+      {
         path: '/contact',
         element: <Contact />
       }
@@ -34,8 +39,6 @@ const router = createBrowserRouter([
 ]);
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RouterProvider router={router}>
-      <Header />
-    </RouterProvider>
+    <RouterProvider router={router} />
   </StrictMode>,
 )

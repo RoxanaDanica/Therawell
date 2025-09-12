@@ -5,7 +5,15 @@ export default {
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        'gray' : '#AFAFAF',
+        'grayish-orange' : '#FBF0DA',
+        'grayish-cyan': '#657c7c',
+        'gray-light':'#eee',
+      }
+    },
+    
   },
   plugins: [],
 }
